@@ -4,7 +4,7 @@
 
 ## 下载
 
-到 [Releases](https://github.com/xsy913/yurivault-apk/releases/latest) 下载最新的 `yurivault.apk`，直接安装。
+到 [Releases](https://github.com/xsy913/yurivault-apk/releases/latest) 下载最新的 `.apk`（文件名带版本号），直接安装。
 
 - **覆盖安装即可升级**：收藏、评分、已经下载到手机里的图片都会保留
 - 签名固定，不需要卸载重装
